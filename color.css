@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0a0a0a;
+    color: white;
+}
+
+header {
+    background-color: #0f0f0f;
+    padding: 20px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #00aaff;
+    letter-spacing: 1px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.hero {
+    background-image: url('background.jpg');
+    background-size: cover;
+    background-position: center;
+    height: 420px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 60px;
+}
+
+.hero h1 {
+    font-size: 50px;
+    max-width: 500px;
+    text-shadow: 0 0 15px black;
+}
+
+.hero button {
+    margin-top: 20px;
+    padding: 12px 25px;
+    font-size: 20px;
+    border: none;
+    border-radius: 5px;
+    background-color: #00aaff;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background-color: #0088cc;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 34px;
+    margin-top: 50px;
+    margin-bottom: 25px;
+}
+
+.movie-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 0 40px;
+}
+
+.movie {
+    background-color: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.25s;
+    border: 1px solid #222;
+}
+
+.movie:hover {
+    transform: scale(1.04);
+    border-color: #00aaff;
+}
+
+.movie img {
+    width: 100%;                                
+    height: 350px;
+    object-fit: cover;
+}
+
+.movie-info {
+    padding: 15px;
+}
+
+.movie-info h3 {
+    margin: 0;
+    font-size: 22px;
+    color: #00aaff;
+}
+
+.movie-info p {
+    font-size: 15px;
+    color: #cccccc;
+}
+
+.movie-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto 40px auto;
+}
+
+.movie-row {
+    display: flex;
+    background: #111;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #222;
+    transition: transform 0.2s;
+}
+
+.movie-row:hover {
+    transform: scale(1.02);
+}
+
+.movie-row img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+}
+
+.movie-text {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.movie-text h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+
+.footer {
+    background-color: #0f0f0f;
+    padding: 25px;
+    text-align: center;
+    margin-top: 50px;
+    border-top: 1px solid #333;
+}
+
+#logo{
+    border-radius: 10px;
+}
